@@ -1,10 +1,16 @@
-## Hi there
-- I'm AmirAnsarpour.
+<div align="center">
 
-### Find me:
-- [GitHub site](https://amiransarpour.ir) <br />
-- [instagram](https://instagram.com/AmirAnsarpour_) <br />
-- [telegram](https://t.me/AmirAnsarpour) <br />
+<h3><code>amir@github ~ $ whoami</code></h3>
+
+<img src="./assets/whoami.svg" width="860" alt="ASCII Rick waving in front of an orange portal, next to a terminal card: Amir Ansarpour, Tehran, amiransarpour.ir" />
+
+<h3><code>amir@github ~ $ cat contact.txt</code></h3>
+
+<a href="https://amiransarpour.ir"><img src="./assets/website.svg" height="34" alt="Website: amiransarpour.ir" /></a>
+<a href="https://instagram.com/AmirAnsarpour_"><img src="./assets/instagram.svg" height="34" alt="Instagram: @AmirAnsarpour_" /></a>
+<a href="https://t.me/AmirAnsarpour"><img src="./assets/telegram.svg" height="34" alt="Telegram: @AmirAnsarpour" /></a>
+
+</div>
 
 <!--
 #### languages
