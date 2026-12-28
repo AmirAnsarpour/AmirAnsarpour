@@ -1,10 +1,8 @@
 <div align="center">
 
-<h3><code>amir@github ~ $ whoami</code></h3>
+<img src="./assets/whoami.svg" width="860" alt="ASCII Rick waving in front of an orange portal, next to the name Amir Ansarpour" />
 
-<img src="./assets/whoami.svg" width="860" alt="ASCII Rick waving in front of an orange portal, next to a terminal card: Amir Ansarpour, Tehran, amiransarpour.ir" />
-
-<h3><code>amir@github ~ $ cat contact.txt</code></h3>
+<br><br>
 
 <a href="https://amiransarpour.ir"><img src="./assets/website.svg" height="34" alt="Website: amiransarpour.ir" /></a>
 <a href="https://instagram.com/AmirAnsarpour_"><img src="./assets/instagram.svg" height="34" alt="Instagram: @AmirAnsarpour_" /></a>
