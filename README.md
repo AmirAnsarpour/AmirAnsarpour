@@ -1,7 +1,5 @@
 ### Amir Ansarpour
 
-Making digital stuff. They work. Usually.
-
 [Website](https://amiransarpour.ir) · [Instagram](https://instagram.com/AmirAnsarpour_) · [Telegram](https://t.me/AmirAnsarpour)
 
 <!--
