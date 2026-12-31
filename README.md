@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/whoami.svg" width="860" alt="ASCII Rick waving in front of an orange portal, next to the name Amir Ansarpour" />
+<img src="./assets/whoami.webp" width="860" alt="ASCII Rick waving in front of an orange portal, next to the name Amir Ansarpour" />
 
 <br><br>
 
