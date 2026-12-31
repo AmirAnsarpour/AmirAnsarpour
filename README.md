@@ -1,15 +1,8 @@
-<pre>
-<b>A M I R</b>
-<b>A N S A   P O U R</b>
+### Amir Ansarpour
 
+Making digital stuff. They work. Usually.
 
-Making digital stuff.
-They work. Usually.
-
-
-────────<b>R</b>───────────────────────────
-<a href="https://amiransarpour.ir">amiransarpour.ir</a>  <a href="https://instagram.com/AmirAnsarpour_">instagram</a>  <a href="https://t.me/AmirAnsarpour">telegram</a>
-</pre>
+[Website](https://amiransarpour.ir) · [Instagram](https://instagram.com/AmirAnsarpour_) · [Telegram](https://t.me/AmirAnsarpour)
 
 <!--
 #### languages
