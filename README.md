@@ -1,6 +1,15 @@
-<a href="https://amiransarpour.ir"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="846" alt="Amir Ansarpour. Making digital stuff. They work. Usually."></picture></a>
+<pre>
+<b>A M I R</b>
+<b>A N S A   P O U R</b>
 
-<a href="https://amiransarpour.ir"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/website-dark.svg"><img src="./assets/website-light.svg" alt="Website: amiransarpour.ir"></picture></a><a href="https://instagram.com/AmirAnsarpour_"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/instagram-dark.svg"><img src="./assets/instagram-light.svg" alt="Instagram: @AmirAnsarpour_"></picture></a><a href="https://t.me/AmirAnsarpour"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/telegram-dark.svg"><img src="./assets/telegram-light.svg" alt="Telegram: @AmirAnsarpour"></picture></a>
+
+Making digital stuff.
+They work. Usually.
+
+
+────────<b>R</b>───────────────────────────
+<a href="https://amiransarpour.ir">amiransarpour.ir</a>  <a href="https://instagram.com/AmirAnsarpour_">instagram</a>  <a href="https://t.me/AmirAnsarpour">telegram</a>
+</pre>
 
 <!--
 #### languages
