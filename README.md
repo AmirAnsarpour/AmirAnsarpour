@@ -1,14 +1,6 @@
-<div align="center">
+<a href="https://amiransarpour.ir"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="846" alt="Amir Ansarpour. Making digital stuff. They work. Usually."></picture></a>
 
-<img src="./assets/whoami.webp" width="860" alt="ASCII Rick waving in front of an orange portal, next to the name Amir Ansarpour" />
-
-<br><br>
-
-<a href="https://amiransarpour.ir"><img src="./assets/website.svg" height="34" alt="Website: amiransarpour.ir" /></a>
-<a href="https://instagram.com/AmirAnsarpour_"><img src="./assets/instagram.svg" height="34" alt="Instagram: @AmirAnsarpour_" /></a>
-<a href="https://t.me/AmirAnsarpour"><img src="./assets/telegram.svg" height="34" alt="Telegram: @AmirAnsarpour" /></a>
-
-</div>
+<a href="https://amiransarpour.ir"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/website-dark.svg"><img src="./assets/website-light.svg" alt="Website: amiransarpour.ir"></picture></a><a href="https://instagram.com/AmirAnsarpour_"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/instagram-dark.svg"><img src="./assets/instagram-light.svg" alt="Instagram: @AmirAnsarpour_"></picture></a><a href="https://t.me/AmirAnsarpour"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/telegram-dark.svg"><img src="./assets/telegram-light.svg" alt="Telegram: @AmirAnsarpour"></picture></a>
 
 <!--
 #### languages
